@@ -1,0 +1,28 @@
+.echo{
+   background-color: rgba(220, 220, 200, 0.7);
+   min-height: 100%;
+   padding: 1px;
+}
+
+.title{
+  color:#3E3A36;
+  font-size: 1.6rem;
+  padding: 15px;
+  text-align: center;
+}
+
+.more{
+  align-items: stretch;
+  color: #000;
+  display:grid;
+  gap:30px;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+}
+
+@media (max-width:768px) {
+  .more{
+    display: flex;
+    flex-direction: column;
+  }
+}

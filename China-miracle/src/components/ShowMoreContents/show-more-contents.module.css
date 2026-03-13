@@ -1,0 +1,43 @@
+.content{
+  align-items: center;
+  background-color: rgb(36,36,11);
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right:0;
+  bottom:0;
+}
+
+.container{
+  border-radius: 10px;
+  background-color: snow;
+  max-width: 40%;
+  padding: 24px;
+}
+
+.container img{
+  width:100%;
+}
+
+.button{
+  background-color: #614458;
+  border: 1px solid black;
+  border-radius: 10px;
+  color: azure;
+  cursor: pointer;
+  padding: 10px;
+}
+
+@media (max-width:768px) {
+  .container{
+    max-width: 90%;
+  }
+}
+
+@media (min-width:800px) and (max-width:1024px){
+  .container{
+    max-width: 90%;
+  }
+}

@@ -1,0 +1,18 @@
+.palace{
+  align-items: stretch;
+  background-color: white;
+  color: #000;
+  display:grid;
+  min-height: 100%;
+  gap:30px;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+}
+
+@media (max-width:768px) {
+  .palace{
+    display: flex;
+    flex-direction: column;
+  }
+}
+

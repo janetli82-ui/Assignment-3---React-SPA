@@ -1,0 +1,87 @@
+.heavenly{
+  background-image:url("./images/bgc.jpg") ;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+  opacity: 0.6;
+  padding: 10px;
+  position: relative;
+}
+
+.heavenly .item:nth-child(1) {
+  color: white;
+  font-family: "Helvetica Light", sans-serif;
+  font-size: 24px;
+  left: 15%;
+  opacity: 0.9;
+  position: absolute;
+  text-shadow: 0 0 12px black;
+  top: 10%;
+}
+
+.heavenly .item:nth-child(2) {
+  color: white;
+  font-family: "Helvetica Light", sans-serif;
+  font-size: 40px;
+  left: 50%;
+  opacity: 1;
+  position: absolute;
+  top: 35%;
+  text-shadow: 2px 2px 8px black;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.heavenly .item:nth-child(3) {
+  bottom: 30%;
+  color:  #2c3e50;
+  font-family: "Helvetica Light", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  opacity: 0.85;
+  position: absolute;
+  right: 20%;
+}
+
+.heavenly .item:nth-child(4) {
+  bottom: 15%;
+  color: white;
+  font-family: "Helvetica Light", sans-serif;
+  font-size: 22px;
+  left: 50%;
+  opacity: 1;
+  position: absolute;
+  text-shadow: 1px 1px 6px black;
+  transform: translateX(-50%);
+}
+
+
+@media (max-width: 430px) {
+  .heavenly .item:nth-child(1) {
+    font-size: 18px; 
+  }
+  
+  .heavenly .item:nth-child(2) {
+    font-size: 24px;  
+    top: 28%;  
+    opacity: 1;
+  }
+  
+  .heavenly .item:nth-child(3) {
+    bottom: 28%;
+    color: white;  
+    font-size: 20px;
+    font-weight: 400;
+    opacity: 0.95;
+    right: 8%;
+  }
+  
+  .heavenly .item:nth-child(4) {
+    bottom: 12%; 
+    font-size: 18px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+}
+

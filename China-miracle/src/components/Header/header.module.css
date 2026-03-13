@@ -1,0 +1,15 @@
+.header{
+  align-items: center;
+  background-color: #333333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  text-align: center;
+}
+
+.header_title{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 2rem;
+}
+
