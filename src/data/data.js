@@ -72,6 +72,13 @@ const miracles = [
     history: "In the 1970s, archaeologists near Changsha uncovered three tombs from the Han Dynasty (2nd century BC). They found an incredibly preserved body of a noblewoman (Lady Dai), along with silk paintings, lacquerware, and texts on health and philosophy—offering an intimate glimpse into ancient Chinese life."
   }
 ]
-
-
 export default miracles
+
+export const getHeavenlyEchoes = () => {
+    return miracles.filter((item) => item.category === "heavenly echoes");
+}
+
+
+export const getEarthlyPalaces = () => {
+    return miracles.filter((item) => item.category === "earthly palaces");
+}

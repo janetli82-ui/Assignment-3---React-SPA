@@ -17,7 +17,7 @@ const HeavenlyEchoes = () => {
           <Button showMore={setShowEchoes} details={showEchoes}/>
         </div>
       ) : (
-        <EchoesCollection showMore={setShowEchoes} />
+        <EchoesCollection />
       )}
     </>
   );

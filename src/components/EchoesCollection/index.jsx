@@ -1,22 +1,18 @@
 import styles from "./echoes-collection.module.css";
-import miracles from "../../data/data";
+import { getHeavenlyEchoes } from "../../data/data";
 import Card from "../Card";
 
-const EchoesCollection = (showMore) => {
+const EchoesCollection = () => {
   return (
     <>
-      {showMore && (
         <div className={styles.echo}>
           <h3 className={styles.title}>Echoes Collection</h3>
           <div className={styles.more}>
-            {miracles
-              .filter((item) => item.category === "heavenly echoes")
-              .map((item, index) => (
+            {getHeavenlyEchoes().map((item, index) => (
                 <Card miracle={item} key={index} />
               ))}
           </div>
         </div>
-      )}
     </>
   );
 };
